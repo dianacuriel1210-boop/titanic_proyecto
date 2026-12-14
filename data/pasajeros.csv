@@ -1,0 +1,6 @@
+pclass,sex,age,sibsp,parch,fare,embarked
+1,female,29,0,0,211.34,S
+3,male,40,0,0,14.5,S
+2,female,8,1,1,26.0,S
+3,male,5,1,1,20.0,C
+1,male,55,0,0,50.0,C
